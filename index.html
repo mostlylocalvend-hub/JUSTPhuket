@@ -8,7 +8,7 @@
     body {
       margin: 0;
       height: 100vh;
-      background-color: #f7efe1; /* soft cream tone */
+      background-color: #3b0066; /* deep purple background */
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -17,35 +17,13 @@
       text-align: center;
     }
     h1 {
-      color: #1a1a1a; /* solid black title */
-      font-size: 3em;
+      color: #ffffff;
+      font-size: clamp(3rem, 8vw, 8rem); /* responsive large title */
       margin: 0.2em;
+      letter-spacing: 2px;
     }
     h2 {
-      color: #5555aa; /* complementary blue tone for subtitle */
-      font-size: 1.2em;
+      color: #ffd700; /* gold subtitle */
+      font-size: clamp(1.5rem, 3vw, 3rem);
       font-weight: 400;
       margin-bottom: 2em;
-    }
-    .banner {
-      background-color: #ffcc00; /* Thai-inspired bright gold */
-      color: #b30000; /* deep red text */
-      padding: 15px 40px;
-      font-size: 1.5em;
-      font-weight: bold;
-      border-radius: 25px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-      animation: pulse 2s infinite;
-    }
-    @keyframes pulse {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.05); opacity: 0.9; }
-    }
-  </style>
-</head>
-<body>
-  <h1>JUST Phuket</h1>
-  <h2>Luxury travel meets Thai innovation — 50% shared growth</h2>
-  <div class="banner">Coming Soon</div>
-</body>
-</html>
